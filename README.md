@@ -1,8 +1,7 @@
 # Comparative Judgment Method & Related Works
 
-**Author:** Wei Hua (花潍), independent researcher
+**Author:** Wei Hua, independent researcher
 **ORCID:** [0009-0003-3040-0750](https://orcid.org/0009-0003-3040-0750)
-**Contact:** topyeah@163.com
 
 ---
 
